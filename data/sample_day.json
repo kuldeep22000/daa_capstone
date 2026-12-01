@@ -1,0 +1,29 @@
+{
+  "day_name": "A busy Tuesday around North Delhi",
+  "depot": "Kashmere Gate",
+  "capacity": 18,
+  "locations": ["Kashmere Gate", "Civil Lines", "Kamla Nagar", "Model Town", "Karol Bagh", "Connaught Place", "Paharganj", "Rohini"],
+  "roads": [
+    {"from": "Kashmere Gate", "to": "Civil Lines", "distance": 3},
+    {"from": "Kashmere Gate", "to": "Kamla Nagar", "distance": 4},
+    {"from": "Civil Lines", "to": "Kamla Nagar", "distance": 2},
+    {"from": "Civil Lines", "to": "Model Town", "distance": 5},
+    {"from": "Kamla Nagar", "to": "Model Town", "distance": 4},
+    {"from": "Kashmere Gate", "to": "Paharganj", "distance": 6},
+    {"from": "Paharganj", "to": "Karol Bagh", "distance": 4},
+    {"from": "Paharganj", "to": "Connaught Place", "distance": 3},
+    {"from": "Karol Bagh", "to": "Connaught Place", "distance": 5},
+    {"from": "Model Town", "to": "Rohini", "distance": 9},
+    {"from": "Kamla Nagar", "to": "Karol Bagh", "distance": 8}
+  ],
+  "parcels": [
+    {"id": "P-101", "recipient": "Aarav Mehta", "location": "Civil Lines", "weight": 5, "value": 9, "deadline": "09:30"},
+    {"id": "P-102", "recipient": "Nisha Kapoor", "location": "Kamla Nagar", "weight": 4, "value": 7, "deadline": "10:00"},
+    {"id": "P-103", "recipient": "Rohan Khanna", "location": "Karol Bagh", "weight": 7, "value": 10, "deadline": "11:00"},
+    {"id": "P-104", "recipient": "Meera Sethi", "location": "Connaught Place", "weight": 6, "value": 8, "deadline": "10:30"},
+    {"id": "P-105", "recipient": "Kabir Anand", "location": "Model Town", "weight": 3, "value": 6, "deadline": "12:00"},
+    {"id": "P-106", "recipient": "Ira Malhotra", "location": "Paharganj", "weight": 2, "value": 4, "deadline": "09:45"},
+    {"id": "P-107", "recipient": "Dev Arora", "location": "Rohini", "weight": 9, "value": 12, "deadline": "13:00"},
+    {"id": "P-108", "recipient": "Tara Bhasin", "location": "Civil Lines", "weight": 4, "value": 5, "deadline": "11:30"}
+  ]
+}
